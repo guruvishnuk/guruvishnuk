@@ -31,71 +31,75 @@
   <text x="48" y="46" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="2.5" fill="#FF4D1C">02 — LIVE // GITHUB TELEMETRY</text>
   
   <g transform="translate(340, 30)">
-    <rect width="78" height="22" rx="11" fill="#111522" stroke="#FFB020" stroke-width="1"/>
-    <circle cx="14" cy="11" r="3.5" fill="#FFB020">
-      
+    <rect width="78" height="22" rx="11" fill="#111522" stroke="#B7F63B" stroke-width="1"/>
+    <circle cx="14" cy="11" r="3.5" fill="#B7F63B">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
     </circle>
-    <text x="24" y="15" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#FFB020">SAMPLE</text>
+    <text x="24" y="15" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#B7F63B">LIVE</text>
   </g>
-  <text x="1152" y="46" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8A92AB">synced 2026-12-10 17:26 UTC</text>
+  <text x="1152" y="46" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8A92AB">synced 2026-12-10 17:28 UTC</text>
   <line x1="48" y1="62" x2="1152" y2="62" stroke="#1C2233" stroke-width="1"/>
 
   
     <g transform="translate(48, 82)">
       <rect width="172" height="84" rx="14" fill="#111522" stroke="#1C2233" stroke-width="1"/>
       <text x="18" y="28" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#8A92AB">REPOS</text>
-      <text x="18" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1.5" fill="#EEF0F7">18</text>
+      <text x="18" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1.5" fill="#EEF0F7">27</text>
     </g>
 
     <g transform="translate(234, 82)">
       <rect width="172" height="84" rx="14" fill="#111522" stroke="#1C2233" stroke-width="1"/>
       <text x="18" y="28" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#8A92AB">STARS</text>
-      <text x="18" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1.5" fill="#FFB020">42</text>
+      <text x="18" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1.5" fill="#FFB020">4</text>
     </g>
 
     <g transform="translate(420, 82)">
       <rect width="172" height="84" rx="14" fill="#111522" stroke="#1C2233" stroke-width="1"/>
       <text x="18" y="28" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#8A92AB">FOLLOWERS</text>
-      <text x="18" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1.5" fill="#2DE2E6">24</text>
+      <text x="18" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1.5" fill="#2DE2E6">16</text>
     </g>
 
     <g transform="translate(606, 82)">
       <rect width="172" height="84" rx="14" fill="#111522" stroke="#1C2233" stroke-width="1"/>
       <text x="18" y="28" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#8A92AB">COMMITS</text>
-      <text x="18" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1.5" fill="#FF4D1C">312</text>
+      <text x="18" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1.5" fill="#FF4D1C">285</text>
     </g>
 
     <g transform="translate(792, 82)">
       <rect width="172" height="84" rx="14" fill="#111522" stroke="#1C2233" stroke-width="1"/>
       <text x="18" y="28" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#8A92AB">PULL REQS</text>
-      <text x="18" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1.5" fill="#9B6BFF">28</text>
+      <text x="18" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1.5" fill="#9B6BFF">5</text>
     </g>
 
     <g transform="translate(978, 82)">
       <rect width="172" height="84" rx="14" fill="#111522" stroke="#1C2233" stroke-width="1"/>
       <text x="18" y="28" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#8A92AB">CONTRIBS</text>
-      <text x="18" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1.5" fill="#B7F63B">486</text>
+      <text x="18" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1.5" fill="#B7F63B">311</text>
     </g>
 
   <!-- Language Bar -->
   <g transform="translate(48, 188)">
-    <rect x="0" y="0" width="488" height="10" rx="3" fill="#4C6FFF"/><rect x="491" y="0" width="304" height="10" rx="3" fill="#FFB020"/><rect x="798" y="0" width="181" height="10" rx="3" fill="#2DE2E6"/><rect x="982" y="0" width="120" height="10" rx="3" fill="#FF4D1C"/>
+    <rect x="0" y="0" width="383" height="10" rx="3" fill="#4C6FFF"/><rect x="386" y="0" width="273" height="10" rx="3" fill="#2DE2E6"/><rect x="662" y="0" width="163" height="10" rx="3" fill="#FFB020"/><rect x="828" y="0" width="163" height="10" rx="3" fill="#FF4D1C"/><rect x="994" y="0" width="107" height="10" rx="3" fill="#9B6BFF"/>
   </g>
   
     <g transform="translate(48, 222)">
       <circle cx="5" cy="-4" r="4.5" fill="#4C6FFF"/>
-      <text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#EEF0F7">TypeScript <tspan fill="#8A92AB">(8)</tspan></text>
+      <text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#EEF0F7">JavaScript <tspan fill="#8A92AB">(7)</tspan></text>
     </g>
     <g transform="translate(204, 222)">
-      <circle cx="5" cy="-4" r="4.5" fill="#FFB020"/>
-      <text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#EEF0F7">JavaScript <tspan fill="#8A92AB">(5)</tspan></text>
+      <circle cx="5" cy="-4" r="4.5" fill="#2DE2E6"/>
+      <text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#EEF0F7">TypeScript <tspan fill="#8A92AB">(5)</tspan></text>
     </g>
     <g transform="translate(360, 222)">
-      <circle cx="5" cy="-4" r="4.5" fill="#2DE2E6"/>
-      <text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#EEF0F7">Python <tspan fill="#8A92AB">(3)</tspan></text>
+      <circle cx="5" cy="-4" r="4.5" fill="#FFB020"/>
+      <text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#EEF0F7">HTML <tspan fill="#8A92AB">(3)</tspan></text>
     </g>
-    <g transform="translate(484, 222)">
+    <g transform="translate(468, 222)">
       <circle cx="5" cy="-4" r="4.5" fill="#FF4D1C"/>
-      <text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#EEF0F7">Java <tspan fill="#8A92AB">(2)</tspan></text>
+      <text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#EEF0F7">Java <tspan fill="#8A92AB">(3)</tspan></text>
+    </g>
+    <g transform="translate(576, 222)">
+      <circle cx="5" cy="-4" r="4.5" fill="#9B6BFF"/>
+      <text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#EEF0F7">Python <tspan fill="#8A92AB">(2)</tspan></text>
     </g>
 </svg>
