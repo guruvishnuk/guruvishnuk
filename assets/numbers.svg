@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="100%" height="100%">
+  
+  <defs>
+    <pattern id="num-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1C2233" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+    <radialGradient id="num-glow-tr" cx="92%" cy="10%" r="50%">
+      <stop offset="0%" stop-color="#2DE2E6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#2DE2E6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="num-glow-bl" cx="8%" cy="90%" r="50%">
+      <stop offset="0%" stop-color="#4C6FFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#4C6FFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="num-neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="1200" height="200" rx="22" fill="#06070B"/>
+  <rect x="1" y="1" width="1198" height="198" rx="22" fill="#0C0F17" stroke="#1C2233" stroke-width="1"/>
+  <rect x="1" y="1" width="1198" height="198" rx="22" fill="url(#num-grid)"/>
+  <rect x="1" y="1" width="1198" height="198" rx="22" fill="url(#num-glow-tr)"/>
+  <rect x="1" y="1" width="1198" height="198" rx="22" fill="url(#num-glow-bl)"/>
+  
+    <g transform="translate(32, 24)">
+      <rect width="270" height="152" rx="16" fill="#111522" stroke="#1C2233" stroke-width="1"/>
+      <text x="22" y="32" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="2" fill="#8A92AB">API CALLS</text>
+      <text x="22" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-2" fill="#FF4D1C" filter="url(#num-neon)">−60%</text>
+      <text x="22" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#8A92AB">debounced search pipeline</text>
+      <g transform="translate(22, 118)">
+        <path d="M 0 12 L 35 16 L 70 28 L 105 32 L 140 42 L 180 46" fill="none" stroke="#FF4D1C" stroke-width="2" stroke-linecap="round" stroke-dasharray="260" stroke-dashoffset="260">
+          <animate attributeName="stroke-dashoffset" from="260" to="0" dur="1.8s" begin="0.00s" fill="freeze"/>
+        </path>
+      </g>
+    </g>
+
+    <g transform="translate(320, 24)">
+      <rect width="270" height="152" rx="16" fill="#111522" stroke="#1C2233" stroke-width="1"/>
+      <text x="22" y="32" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="2" fill="#8A92AB">BUNDLE SIZE</text>
+      <text x="22" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-2" fill="#2DE2E6" filter="url(#num-neon)">−35%</text>
+      <text x="22" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#8A92AB">route &amp; lazy code-split</text>
+      <g transform="translate(22, 118)">
+        <path d="M 0 14 L 40 20 L 80 22 L 120 36 L 160 40 L 180 44" fill="none" stroke="#2DE2E6" stroke-width="2" stroke-linecap="round" stroke-dasharray="260" stroke-dashoffset="260">
+          <animate attributeName="stroke-dashoffset" from="260" to="0" dur="1.8s" begin="0.25s" fill="freeze"/>
+        </path>
+      </g>
+    </g>
+
+    <g transform="translate(608, 24)">
+      <rect width="270" height="152" rx="16" fill="#111522" stroke="#1C2233" stroke-width="1"/>
+      <text x="22" y="32" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="2" fill="#8A92AB">DEV VELOCITY</text>
+      <text x="22" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-2" fill="#4C6FFF" filter="url(#num-neon)">+40%</text>
+      <text x="22" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#8A92AB">12+ reusable UI primitives</text>
+      <g transform="translate(22, 118)">
+        <path d="M 0 44 L 35 38 L 70 30 L 105 24 L 140 16 L 180 10" fill="none" stroke="#4C6FFF" stroke-width="2" stroke-linecap="round" stroke-dasharray="260" stroke-dashoffset="260">
+          <animate attributeName="stroke-dashoffset" from="260" to="0" dur="1.8s" begin="0.50s" fill="freeze"/>
+        </path>
+      </g>
+    </g>
+
+    <g transform="translate(896, 24)">
+      <rect width="270" height="152" rx="16" fill="#111522" stroke="#1C2233" stroke-width="1"/>
+      <text x="22" y="32" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="2" fill="#8A92AB">LIGHTHOUSE</text>
+      <text x="22" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-2" fill="#B7F63B" filter="url(#num-neon)">96+</text>
+      <text x="22" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#8A92AB">WCAG 2.1 AA compliant</text>
+      <g transform="translate(22, 118)">
+        <path d="M 0 38 L 35 32 L 70 24 L 105 18 L 140 14 L 180 10" fill="none" stroke="#B7F63B" stroke-width="2" stroke-linecap="round" stroke-dasharray="260" stroke-dashoffset="260">
+          <animate attributeName="stroke-dashoffset" from="260" to="0" dur="1.8s" begin="0.75s" fill="freeze"/>
+        </path>
+      </g>
+    </g>
+</svg>

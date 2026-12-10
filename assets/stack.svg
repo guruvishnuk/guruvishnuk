@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" height="100%">
+  
+  <defs>
+    <pattern id="stack-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1C2233" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+    <radialGradient id="stack-glow-tr" cx="92%" cy="10%" r="50%">
+      <stop offset="0%" stop-color="#9B6BFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#9B6BFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="stack-glow-bl" cx="8%" cy="90%" r="50%">
+      <stop offset="0%" stop-color="#4C6FFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#4C6FFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="stack-neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="1200" height="380" rx="22" fill="#06070B"/>
+  <rect x="1" y="1" width="1198" height="378" rx="22" fill="#0C0F17" stroke="#1C2233" stroke-width="1"/>
+  <rect x="1" y="1" width="1198" height="378" rx="22" fill="url(#stack-grid)"/>
+  <rect x="1" y="1" width="1198" height="378" rx="22" fill="url(#stack-glow-tr)"/>
+  <rect x="1" y="1" width="1198" height="378" rx="22" fill="url(#stack-glow-bl)"/>
+
+  <text x="48" y="46" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="2.5" fill="#FF4D1C">04 — STACK // ORBITAL ARCHITECTURE</text>
+  <text x="1152" y="46" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#565E78">3 CONCENTRIC RINGS</text>
+  <line x1="48" y1="62" x2="1152" y2="62" stroke="#1C2233" stroke-width="1"/>
+
+  <!-- Orbital Rings -->
+  <g transform="translate(340, 205)">
+    <ellipse cx="0" cy="0" rx="235" ry="145" fill="none" stroke="#1C2233" stroke-width="1" stroke-dasharray="4 4"/>
+    <ellipse cx="0" cy="0" rx="165" ry="102" fill="none" stroke="#1C2233" stroke-width="1" stroke-dasharray="4 4"/>
+    <ellipse cx="0" cy="0" rx="95" ry="59" fill="none" stroke="#1C2233" stroke-width="1"/>
+
+    <!-- Pulsing Core -->
+    <circle cx="0" cy="0" r="24" fill="#111522" stroke="#FF4D1C" stroke-width="2">
+      <animate attributeName="r" values="22;26;22" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="0" y="4" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#FF4D1C">CORE</text>
+
+    <!-- Ring 1: Client -->
+    
+    <g transform="translate(89, 20)">
+      <rect x="-40" y="-13" width="80" height="26" rx="13" fill="#111522" stroke="#FF4D1C" stroke-width="1.2"/>
+      <text x="0" y="4" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#EEF0F7">React 19</text>
+    </g>
+    
+    <g transform="translate(-89, 20)">
+      <rect x="-47.5" y="-13" width="95" height="26" rx="13" fill="#111522" stroke="#FF4D1C" stroke-width="1.2"/>
+      <text x="0" y="4" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#EEF0F7">Next.js 14</text>
+    </g>
+    
+    <g transform="translate(0, -59)">
+      <rect x="-47.5" y="-13" width="95" height="26" rx="13" fill="#111522" stroke="#FF4D1C" stroke-width="1.2"/>
+      <text x="0" y="4" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#EEF0F7">TypeScript</text>
+    </g>
+
+    <!-- Ring 2: Services -->
+    
+    <g transform="translate(117, 72)">
+      <rect x="-36.25" y="-13" width="72.5" height="26" rx="13" fill="#111522" stroke="#2DE2E6" stroke-width="1.2"/>
+      <text x="0" y="4" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#EEF0F7">Node.js</text>
+    </g>
+    
+    <g transform="translate(-159, -26)">
+      <rect x="-36.25" y="-13" width="72.5" height="26" rx="13" fill="#111522" stroke="#2DE2E6" stroke-width="1.2"/>
+      <text x="0" y="4" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#EEF0F7">FastAPI</text>
+    </g>
+    
+    <g transform="translate(117, -72)">
+      <rect x="-40" y="-13" width="80" height="26" rx="13" fill="#111522" stroke="#2DE2E6" stroke-width="1.2"/>
+      <text x="0" y="4" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#EEF0F7">Three.js</text>
+    </g>
+
+    <!-- Ring 3: Data + Cloud -->
+    
+    <g transform="translate(231, 25)">
+      <rect x="-47.5" y="-13" width="95" height="26" rx="13" fill="#111522" stroke="#4C6FFF" stroke-width="1.2"/>
+      <text x="0" y="4" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#EEF0F7">PostgreSQL</text>
+    </g>
+    
+    <g transform="translate(-151, 112)">
+      <rect x="-28.75" y="-13" width="57.5" height="26" rx="13" fill="#111522" stroke="#4C6FFF" stroke-width="1.2"/>
+      <text x="0" y="4" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#EEF0F7">Redis</text>
+    </g>
+    
+    <g transform="translate(-151, -112)">
+      <rect x="-32.5" y="-13" width="65" height="26" rx="13" fill="#111522" stroke="#4C6FFF" stroke-width="1.2"/>
+      <text x="0" y="4" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#EEF0F7">Docker</text>
+    </g>
+    
+    <g transform="translate(204, -73)">
+      <rect x="-43.75" y="-13" width="87.5" height="26" rx="13" fill="#111522" stroke="#4C6FFF" stroke-width="1.2"/>
+      <text x="0" y="4" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#EEF0F7">GitHub CI</text>
+    </g>
+  </g>
+
+  <!-- Right Legend Column -->
+  <g transform="translate(660, 88)">
+    <rect width="492" height="254" rx="16" fill="#111522" stroke="#1C2233" stroke-width="1"/>
+
+    <g transform="translate(26, 36)">
+      <circle cx="6" cy="-4" r="5" fill="#FF4D1C"/>
+      <text x="22" y="0" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#FF4D1C">CLIENT &amp; 3D</text>
+      <text x="22" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#EEF0F7">React 19 · Next.js 14 · TypeScript · Three.js · R3F · Tailwind v4</text>
+    </g>
+
+    <g transform="translate(26, 114)">
+      <circle cx="6" cy="-4" r="5" fill="#2DE2E6"/>
+      <text x="22" y="0" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#2DE2E6">SERVICES &amp; APIS</text>
+      <text x="22" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#EEF0F7">Node.js · Express · FastAPI · Python · Java · Django · REST</text>
+    </g>
+
+    <g transform="translate(26, 192)">
+      <circle cx="6" cy="-4" r="5" fill="#4C6FFF"/>
+      <text x="22" y="0" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#4C6FFF">DATA &amp; INFRA</text>
+      <text x="22" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#EEF0F7">PostgreSQL · Redis · Prisma · Docker · GitHub Actions · Vitest</text>
+    </g>
+  </g>
+</svg>
