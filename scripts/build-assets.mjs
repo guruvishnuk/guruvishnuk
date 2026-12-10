@@ -401,17 +401,20 @@ function buildHero() {
     <!-- 3-Line Typed Terminal -->
     <g transform="translate(0, 212)">
       <rect width="560" height="122" rx="14" fill="${T.bg}" stroke="${T.line}" stroke-width="1"/>
-      <g transform="translate(20, 30)" clip-path="url(#hero-term-1)">
+      <g transform="translate(20, 30)">
         <text x="0" y="0" font-family="${FONT_MONO}" font-size="12.5" fill="${T.cyan}">$ whoami</text>
         <text x="86" y="0" font-family="${FONT_MONO}" font-size="12.5" fill="${T.text}">Frontend Developer @ CandorWorks</text>
+        <animate attributeName="opacity" from="0.3" to="1" dur="0.6s" begin="0.1s" fill="freeze"/>
       </g>
-      <g transform="translate(20, 62)" clip-path="url(#hero-term-2)">
+      <g transform="translate(20, 62)">
         <text x="0" y="0" font-family="${FONT_MONO}" font-size="12.5" fill="${T.amber}">$ now --building</text>
         <text x="148" y="0" font-family="${FONT_MONO}" font-size="12.5" fill="${T.text}">Node · Postgres · Redis · Docker</text>
+        <animate attributeName="opacity" from="0.3" to="1" dur="0.6s" begin="0.5s" fill="freeze"/>
       </g>
-      <g transform="translate(20, 94)" clip-path="url(#hero-term-3)">
+      <g transform="translate(20, 94)">
         <text x="0" y="0" font-family="${FONT_MONO}" font-size="12.5" fill="${T.lime}">$ status</text>
         <text x="86" y="0" font-family="${FONT_MONO}" font-size="12.5" fill="${T.text}">Open to Frontend / Full-Stack roles</text>
+        <animate attributeName="opacity" from="0.3" to="1" dur="0.6s" begin="0.9s" fill="freeze"/>
       </g>
       <!-- Blinking Cursor -->
       <rect x="442" y="82" width="8" height="15" fill="${T.vermilion}">
