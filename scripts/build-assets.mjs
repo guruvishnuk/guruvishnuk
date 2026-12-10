@@ -372,9 +372,9 @@ function buildHero() {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="100%" height="100%">
   ${surfaceDefs('hero', T.vermilion)}
   <defs>
-    <clipPath id="hero-term-1"><rect x="0" y="0" width="0" height="24"><animate attributeName="width" from="0" to="540" dur="1.4s" begin="0.2s" fill="freeze"/></rect></clipPath>
-    <clipPath id="hero-term-2"><rect x="0" y="0" width="0" height="24"><animate attributeName="width" from="0" to="540" dur="1.4s" begin="1.1s" fill="freeze"/></rect></clipPath>
-    <clipPath id="hero-term-3"><rect x="0" y="0" width="0" height="24"><animate attributeName="width" from="0" to="540" dur="1.4s" begin="2.0s" fill="freeze"/></rect></clipPath>
+    <clipPath id="hero-term-1"><rect x="0" y="-18" width="540" height="26"><animate attributeName="width" from="0" to="540" dur="1.2s" begin="0.2s" fill="freeze"/></rect></clipPath>
+    <clipPath id="hero-term-2"><rect x="0" y="-18" width="540" height="26"><animate attributeName="width" from="0" to="540" dur="1.2s" begin="0.9s" fill="freeze"/></rect></clipPath>
+    <clipPath id="hero-term-3"><rect x="0" y="-18" width="540" height="26"><animate attributeName="width" from="0" to="540" dur="1.2s" begin="1.6s" fill="freeze"/></rect></clipPath>
     <clipPath id="hero-ticker-clip"><rect x="32" y="486" width="1136" height="34"/></clipPath>
   </defs>
   ${surfaceBg('hero', 1200, 540)}
